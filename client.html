@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Espace client ItsLoni Labs">
+    <title>Espace client | ItsLoni Labs</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/client.css">
+</head>
+
+<body class="client-page">
+
+    <header class="client-header">
+        <a href="index.html" class="brand">
+            <span class="logo">IL</span>
+            <span>
+                ItsLoni Labs
+                <small>CLIENT AREA</small>
+            </span>
+        </a>
+
+        <a href="index.html" class="client-back">
+            ← Retour au site
+        </a>
+    </header>
+
+    <main class="client-main">
+
+        <div class="client-glow"></div>
+
+        <section class="client-card">
+
+            <div class="client-logo">IL</div>
+
+            <div class="client-heading">
+                <span class="client-kicker">ITSLONI LABS / ACCOUNT</span>
+                <h1 id="formTitle">Bienvenue chez vous.</h1>
+                <p id="formDescription">
+                    Connectez-vous pour accéder à votre espace client.
+                </p>
+            </div>
+
+            <div class="client-tabs">
+                <button class="client-tab active" id="loginTab" type="button">
+                    Connexion
+                </button>
+
+                <button class="client-tab" id="registerTab" type="button">
+                    Inscription
+                </button>
+            </div>
+
+            <!-- CONNEXION -->
+
+            <form id="loginForm" class="client-form">
+
+                <label for="loginEmail">Adresse e-mail</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="nom@exemple.fr"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="loginPassword">Mot de passe</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Votre mot de passe"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <div class="client-options">
+                    <label class="remember-label">
+                        <input type="checkbox" id="rememberMe">
+                        Se souvenir de moi
+                    </label>
+
+                    <span class="forgot-password">Mot de passe oublié ?</span>
+                </div>
+
+                <button type="submit" class="client-submit">
+                    Se connecter <span>→</span>
+                </button>
+
+            </form>
+
+            <!-- INSCRIPTION -->
+
+            <form id="registerForm" class="client-form" hidden>
+
+                <label for="registerName">Nom complet</label>
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Votre nom"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="registerEmail">Adresse e-mail</label>
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="nom@exemple.fr"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="registerPassword">Mot de passe</label>
+                
+                <input
+                    type="text"
+                    id="registerPassword"
+                    placeholder="10 caractères minimum"
+                    minlength="10"
+                    maxlength="72"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <label for="confirmPassword">Confirmer le mot de passe</label>
+                <input
+                    type="text"
+                    id="confirmPassword"
+                    placeholder="Confirmez votre mot de passe"
+                    minlength="10"
+                    maxlength="72"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button type="submit" class="client-submit">
+                    Créer mon compte <span>→</span>
+                </button>
+
+            </form>
+
+            <div id="clientMessage" class="client-message" role="status" aria-live="polite"></div>
+
+            <div class="client-separator">
+                <span>ITSLONI LABS</span>
+            </div>
+
+            <p class="client-footer">
+                Infrastructure · Hébergement · Innovation
+            </p>
+
+        </section>
+
+        <p class="client-bottom">
+            © <span id="clientYear"></span> ItsLoni Labs. Tous droits réservés.
+        </p>
+
+    </main>
+
+    <script src="js/client.js" defer></script>
+
+</body>
+</html>

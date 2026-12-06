@@ -1,0 +1,632 @@
+:root{--ink:#f4f2ff;--muted:#a9afd0;--purple:#a855f7;--blue:#00c8ff;--line:#292447;--pale:#111027;--white:#0b0a18}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--ink);background:#090817}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 24px}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #302752;background:#090817e8;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 7px 20px #7655e83d}.brand small{display:block;color:#a7a1c8;font-size:10px;letter-spacing:2px;font-weight:700;margin-top:1px}.links{display:flex;gap:27px;font-size:13px;color:#c3bfdf;font-weight:650}.links a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;background:linear-gradient(120deg,var(--purple),var(--blue));color:#fff;font-weight:750;font-size:13px;box-shadow:0 0 24px #a855f755,0 0 42px #00c8ff22}.btn.secondary{background:#15132a;color:#f4f2ff;border:1px solid #514078;box-shadow:0 0 16px #a855f722}.hero{padding:92px 0 78px;background:radial-gradient(ellipse at 82% 18%,#5520a866 0,transparent 38%),radial-gradient(ellipse at 10% 70%,#006a9c55 0,transparent 38%),linear-gradient(180deg,#0b091c,#090817)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#d9b8ff;background:#21113d;border:1px solid #6336a8;border-radius:99px;padding:8px 13px;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#00f0b5;box-shadow:0 0 0 4px #00f0b533,0 0 14px #00f0b5}h1{font-size:clamp(42px,5.4vw,67px);line-height:1.04;letter-spacing:-3.5px;margin:22px 0 19px}h1 span{background:linear-gradient(100deg,var(--purple),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:17px;line-height:1.75;color:#c0bddb;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:33px;color:#aaa5c9;font-size:12px}.trust b{color:#22283a}.server-art{min-height:340px;border-radius:28px;background:linear-gradient(145deg,#17172c,#25244c 58%,#18385b);padding:26px;position:relative;overflow:hidden;box-shadow:0 25px 65px #24204d35}.glow{position:absolute;width:260px;height:260px;border-radius:50%;background:#7655e866;filter:blur(65px);right:-40px;top:-50px}.rack{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:28px}.unit{height:100px;border:1px solid #ffffff27;border-radius:14px;background:linear-gradient(135deg,#ffffff14,#ffffff06);padding:14px;color:#fff}.unit strong{font-size:12px;display:block;margin-top:12px}.unit small{color:#c4c6df;font-size:10px}.led{display:inline-block;width:6px;height:6px;border-radius:50%;background:#57e4b2;margin-right:5px;box-shadow:0 0 10px #57e4b2}.art-caption{position:relative;z-index:1;color:#d9dcf4;font-size:11px;letter-spacing:2px;margin-top:18px}.section{padding:76px 0}.section.soft{background:#100e23}.center{text-align:center}.kicker{color:var(--purple);font-size:11px;font-weight:850;letter-spacing:1.8px;text-transform:uppercase}.section h2{font-size:clamp(29px,3.4vw,42px);letter-spacing:-1.6px;margin:12px 0}.sub{color:var(--muted);line-height:1.7;max-width:650px;margin:0 auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:36px}.card{padding:25px;border:1px solid #30294e;border-radius:19px;background:linear-gradient(145deg,#17132e,#100e22);transition:.25s;box-shadow:0 8px 30px #0005}.card:hover{transform:translateY(-4px);box-shadow:0 0 28px #a855f744,0 0 45px #00c8ff18;border-color:#9b5de5}.ico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#55239a,#075b82);box-shadow:0 0 20px #a855f744;display:grid;place-items:center;font-size:22px}.card h3{margin:17px 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.tag{display:inline-block;margin-top:15px;color:#66dcff;font-size:11px;font-weight:800}.feature{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.feature-panel{padding:28px;border-radius:22px;background:linear-gradient(145deg,#21143b,#101f39);border:1px solid #49336f;box-shadow:inset 0 0 35px #4d1b7955}.feature-panel h3{font-size:21px;margin:0 0 18px}.check{display:flex;gap:11px;margin:14px 0;color:#c3bfdc;font-size:13px}.check b{color:#5d48c6}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.step{background:linear-gradient(145deg,#17132e,#100e22);border:1px solid #30294e;border-radius:17px;padding:22px}.num{font-size:12px;color:#66dcff;font-weight:900;letter-spacing:1px}.step h3{font-size:16px;margin:10px 0 7px}.step p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.cta{padding:48px;border-radius:25px;background:radial-gradient(circle at 85% 20%,#126e9b,#241044 55%,#100b22);color:#fff;box-shadow:0 0 45px #7136c533;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:30px;margin:0 0 9px}.cta p{color:#d8d4f5;margin:0;font-size:13px}.cta .btn{background:#fff;color:#2d2b58;box-shadow:none}.footer{padding:35px 0;border-top:1px solid #302752;color:#aaa5c9;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{font-size:11px;color:#9e99bd;margin-top:14px}
+@media(max-width:800px){.links{display:none}.hero{padding:65px 0}.hero-grid,.feature{grid-template-columns:1fr}.server-art{min-height:290px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.cta{padding:30px;display:block}.cta .btn{margin-top:20px}}@media(max-width:520px){.cards{grid-template-columns:1fr}.wrap{padding:0 18px}h1{letter-spacing:-2px}.hero-grid{gap:30px}.trust{gap:12px}}
+::selection{background:#a855f7;color:#fff}.hero h1 span{text-shadow:0 0 28px #a855f755}.server-art{border:1px solid #6344a5;box-shadow:0 0 35px #7c3aed33,0 25px 65px #0008}.unit{border-color:#5a4a8a;background:linear-gradient(135deg,#ffffff18,#00c8ff08)}.card:hover .ico{filter:drop-shadow(0 0 10px #00c8ff88)}.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}.btn{transition:.2s}@media(prefers-reduced-motion:no-preference){.glow{animation:pulse 5s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.55;transform:scale(.9)}to{opacity:1;transform:scale(1.12)}}} 
+/* ===== ITSLONI LABS - ELECTRIC THEME ===== */
+
+:root {
+  --purple: #a855ff;
+  --blue: #00c8ff;
+  --electric: #00e5ff;
+}
+
+/* Fond futuriste */
+body {
+  background:
+    radial-gradient(ellipse at 50% 0%, #211044 0%, transparent 55%),
+    #080713;
+}
+
+/* Titres lumineux */
+h1 span {
+  background: linear-gradient(
+    90deg,
+    #a855ff,
+    #00c8ff,
+    #a855ff
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: electricText 5s linear infinite;
+  filter: drop-shadow(0 0 15px #8b5cf688);
+}
+
+@keyframes electricText {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Boutons électriques */
+.btn {
+  box-shadow:
+    0 0 12px #a855ff88,
+    0 0 28px #00c8ff55;
+  transition: all .3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow:
+    0 0 20px #a855ff,
+    0 0 45px #00c8ff,
+    0 0 70px #00c8ff55;
+}
+
+/* Cartes de services */
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: .3s ease;
+}
+
+.card:hover {
+  border-color: #00c8ff;
+  box-shadow:
+    0 0 20px #a855ff55,
+    0 0 35px #00c8ff33;
+  transform: translateY(-8px);
+}
+
+/* Effet lumineux du serveur */
+.server-art {
+  box-shadow:
+    0 0 25px #a855ff55,
+    0 0 55px #00c8ff22;
+  border-color: #8b5cf6;
+}
+
+/* Navigation */
+.nav {
+  box-shadow: 0 5px 25px #a855ff12;
+}
+
+/* Respect des préférences de mouvement */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==================================
+   ITSLONI LABS - ELECTRIC EXPERIENCE
+================================== */
+
+/* Grille lumineuse en arrière-plan */
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(#8b5cf611 1px, transparent 1px),
+        linear-gradient(90deg, #00c8ff11 1px, transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+/* Halo électrique animé */
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: 5%;
+    top: 5%;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+    background: #782cff33;
+    filter: blur(100px);
+    animation: electricGlow 6s ease-in-out infinite alternate;
+}
+
+@keyframes electricGlow {
+    from {
+        transform: scale(.8);
+        opacity: .4;
+    }
+    to {
+        transform: scale(1.2);
+        opacity: .9;
+    }
+}
+
+/* Cartes des serveurs */
+.unit {
+    transition: .35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.unit:hover {
+    transform: translateY(-6px);
+    border-color: #00c8ff;
+    box-shadow:
+        0 0 15px #00c8ff66,
+        inset 0 0 20px #a855f722;
+}
+
+/* Voyants des serveurs */
+.led {
+    animation: ledPulse 2s infinite;
+}
+
+@keyframes ledPulse {
+    0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 12px #57e4b2;
+    }
+    50% {
+        opacity: .35;
+        box-shadow: 0 0 3px #57e4b2;
+    }
+}
+
+/* Boutons plus dynamiques */
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 50%;
+    height: 200%;
+    transform: rotate(25deg);
+    background: #ffffff33;
+    transition: left .5s ease;
+}
+
+.btn:hover::after {
+    left: 150%;
+}
+
+/* Cartes des services */
+.card {
+    backdrop-filter: blur(12px);
+}
+
+.card:hover {
+    border-color: #a855ff;
+    box-shadow:
+        0 0 15px #a855ff55,
+        0 0 35px #00c8ff22;
+}
+
+/* Titres */
+.section h2 {
+    text-shadow: 0 0 25px #a855f722;
+}
+
+/* Adaptation mobile et accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    .hero::after,
+    .led {
+        animation: none;
+    }
+}
+
+/* MENU MOBILE ITSLONI LABS */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid #a855ff;
+    color: #ffffff;
+    font-size: 25px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 760px) {
+
+    .nav .wrap {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        padding: 12px 0;
+        order: 3;
+    }
+
+    .links.is-open {
+        display: flex;
+    }
+
+    .links a {
+        padding: 14px;
+        border-top: 1px solid rgba(168, 85, 255, 0.18);
+    }
+}
+
+/* ANIMATIONS AU DEFILEMENT */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Décalage progressif des cartes */
+
+.card:nth-child(2) {
+    transition-delay: 0.12s;
+}
+
+.card:nth-child(3) {
+    transition-delay: 0.24s;
+}
+
+.card:nth-child(4) {
+    transition-delay: 0.36s;
+}
+
+.card:nth-child(5) {
+    transition-delay: 0.48s;
+}
+
+.card:nth-child(6) {
+    transition-delay: 0.60s;
+}
+
+/* Respect des préférences de mouvement */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* EFFETS NEON AU SURVOL */
+
+/* Cartes de services */
+.card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a855ff;
+    box-shadow:
+        0 0 12px rgba(168, 85, 255, 0.35),
+        0 0 30px rgba(0, 170, 255, 0.15);
+}
+
+/* Boutons */
+.btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 15px rgba(168, 85, 255, 0.5),
+        0 0 28px rgba(0, 170, 255, 0.2);
+}
+
+/* Liens du menu */
+.links a {
+    transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.links a:hover {
+    color: #a855ff;
+    text-shadow: 0 0 12px rgba(168, 85, 255, 0.8);
+}
+
+/* Préférences de mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .btn,
+    .links a {
+        transition: none;
+    }
+
+    .card:hover,
+    .btn:hover {
+        transform: none;
+    }
+}
+
+/* =================================
+   ITSLONI LABS - PRICING SYSTEM
+================================= */
+
+.pricing-section {
+    overflow: hidden;
+}
+
+.pricing-category {
+    margin-top: 75px;
+}
+
+.pricing-heading {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.pricing-heading > span {
+    color: #a855ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.pricing-heading h3 {
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.pricing-heading p {
+    color: #a5a4ba;
+    font-size: 14px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.price-card {
+    position: relative;
+    text-align: left;
+    padding: 32px 25px !important;
+    overflow: hidden;
+}
+
+.price-card.featured {
+    border: 1px solid #a855ff !important;
+    box-shadow:
+        0 0 18px rgba(168, 85, 255, 0.18),
+        inset 0 0 25px rgba(168, 85, 255, 0.04);
+}
+
+.price-icon {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.price-card h3 {
+    font-size: 23px;
+    margin: 13px 0;
+}
+
+.price {
+    color: #ffffff !important;
+    font-size: 32px !important;
+    font-weight: 850;
+    margin: 20px 0 !important;
+    text-shadow: 0 0 15px rgba(168, 85, 255, 0.35);
+}
+
+.price small {
+    color: #a5a4ba;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.price-card li {
+    color: #c5c4d5;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(168, 85, 255, 0.12);
+}
+
+.price-card li::before {
+    content: "✓";
+    color: #a855ff;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.price-card .btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 20px;
+}
+
+.popular-label {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(90deg, #a855ff, #168bff);
+    color: white;
+    padding: 6px 10px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 20px;
+}
+
+.pricing-disclaimer {
+    color: #88869f;
+    font-size: 12px;
+    margin-top: 55px;
+}
+
+/* RESPONSIVE TARIFS */
+
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .pricing-category {
+        margin-top: 50px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price-card {
+        padding: 28px 20px !important;
+    }
+
+    .pricing-heading h3 {
+        font-size: 23px;
+    }
+}
+
+/* FAQ ITSLONI LABS */
+
+.faq-section {
+    position: relative;
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: 45px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faq-item {
+    background: rgba(18, 15, 38, 0.85);
+    border: 1px solid rgba(168, 85, 255, 0.2);
+    border-radius: 12px;
+    padding: 20px 24px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #a855ff;
+    box-shadow: 0 0 18px rgba(168, 85, 255, 0.15);
+}
+
+.faq-item summary {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 30px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -5px;
+    color: #a855ff;
+    font-size: 24px;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    color: #aaa8bf;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 18px 0 0;
+}
+
+@media (max-width: 600px) {
+    .faq-item {
+        padding: 18px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   ITSLONI LABS - BOUTIQUE NAVIGATION
+===================================== */
+
+.links .nav-shop {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 17px;
+    margin-top: -10px;
+    margin-bottom: -10px;
+    color: #ffffff;
+    font-weight: 800;
+    border: 1px solid rgba(168, 85, 255, 0.65);
+    border-radius: 10px;
+    background: linear-gradient(
+        110deg,
+        rgba(168, 85, 255, 0.25),
+        rgba(0, 200, 255, 0.15)
+    );
+    box-shadow: 0 0 16px rgba(168, 85, 255, 0.2);
+    transition: all 0.25s ease;
+}
+
+.links .nav-shop:hover {
+    color: #ffffff;
+    border-color: #00c8ff;
+    background: linear-gradient(110deg, #873bd5, #168bff);
+    box-shadow: 0 0 22px rgba(0, 200, 255, 0.35);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 760px) {
+    .links .nav-shop {
+        justify-content: center;
+        margin: 8px 14px;
+        padding: 14px;
+    }
+}
+

@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement confirmé | ItsLoni Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .payment-success {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .payment-card {
+            max-width: 550px;
+            width: 100%;
+            padding: 45px 30px;
+            text-align: center;
+            background: rgba(20, 20, 35, 0.95);
+            border: 1px solid rgba(145, 90, 255, 0.4);
+            border-radius: 20px;
+            box-shadow: 0 0 35px rgba(130, 70, 255, 0.15);
+        }
+
+        .success-icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .payment-card h1 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .payment-card p {
+            color: #c4c4d4;
+            line-height: 1.7;
+        }
+
+        .payment-card a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 25px;
+            border-radius: 10px;
+            background: #8655ff;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="payment-success">
+        <div class="payment-card">
+            <div class="success-icon">💜</div>
+
+            <h1>Merci pour ta commande !</h1>
+
+            <p>
+                Ton retour depuis Stripe a bien été reçu.
+                Nous vérifions la confirmation de ton paiement.
+            </p>
+
+            <p>
+                Tu pourras retrouver ta commande dans ton espace client.
+            </p>
+
+            <a href="dashboard.html">Accéder à mon espace client</a>
+        </div>
+    </main>
+
+</body>
+</html>

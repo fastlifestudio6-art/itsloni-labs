@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique | ItsLoni Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/boutique.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">ItsLoni <span>Labs</span></div>
+    <nav class="links">
+        <a href="index.html">Accueil</a>
+        <a href="#gaming">Gaming</a>
+        <a href="#vps">VPS</a>
+        <a href="#web">Web Hosting</a>
+        <a href="#cloud">Cloud</a>
+    </nav>
+</header>
+
+<main class="shop-container">
+
+    <section class="shop-hero">
+        <span class="shop-label">ITSLONI LABS STORE</span>
+        <h1>Votre infrastructure,<br><span>à votre mesure.</span></h1>
+        <p>Découvrez nos futures offres d'hébergement et configurez les ressources adaptées à vos projets.</p>
+    </section>
+
+    <!-- GAMING HOSTING -->
+    <section class="shop-category" id="gaming">
+        <h2>Gaming Hosting</h2>
+        <p>Hébergez vos jeux et créez vos propres communautés.</p>
+
+        <div class="shop-grid">
+
+            <article class="shop-card">
+                <h3>Minecraft</h3>
+                <p>Paper, Spigot, Forge, Fabric...</p>
+                <span>Configuration personnalisable</span>
+                <a href="#minecraft-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>FiveM</h3>
+                <p>Créez votre serveur GTA RP.</p>
+                <span>Configuration personnalisable</span>
+                <a href="#gaming" class="shop-card-button disabled">Bientôt disponible</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>Rust</h3>
+                <p>Votre propre serveur de survie.</p>
+                <span>Bientôt disponible</span>
+                <a href="#gaming" class="shop-card-button disabled">Bientôt disponible</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>ARK</h3>
+                <p>Hébergement de serveurs ARK.</p>
+                <span>Bientôt disponible</span>
+                <a href="#gaming" class="shop-card-button disabled">Bientôt disponible</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>Palworld</h3>
+                <p>Votre monde, vos règles.</p>
+                <span>Bientôt disponible</span>
+                <a href="#gaming" class="shop-card-button disabled">Bientôt disponible</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>Autres jeux</h3>
+                <p>CS2, Valheim, Terraria, Project Zomboid...</p>
+                <span>Catalogue évolutif</span>
+                <a href="#gaming" class="shop-card-button disabled">Bientôt disponible</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONFIGURATEUR MINECRAFT -->
+    <section class="minecraft-config" id="minecraft-config">
+        <div class="config-heading">
+            <span class="shop-label">CONFIGURATEUR GAMING</span>
+            <h2>Configure ton serveur <span>Minecraft</span></h2>
+            <p>Choisis les ressources adaptées à ton serveur.</p>
+        </div>
+
+        <div class="config-layout">
+            <div class="config-options">
+
+                <div class="config-field">
+                    <label for="mc-name">Nom du serveur</label>
+                    <input type="text" id="mc-name" placeholder="Mon serveur Minecraft" maxlength="40">
+                </div>
+
+                <div class="config-field">
+                    <label for="mc-version">Version Minecraft</label>
+                    <select id="mc-version">
+                        <option value="1.21.x">1.21.x</option>
+                        <option value="1.20.1">1.20.1</option>
+                        <option value="1.19.4">1.19.4</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="mc-software">Logiciel serveur</label>
+                    <select id="mc-software">
+                        <option value="Paper">Paper</option>
+                        <option value="Vanilla">Vanilla</option>
+                        <option value="Spigot">Spigot</option>
+                        <option value="Forge">Forge</option>
+                        <option value="Fabric">Fabric</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="mc-ram">Mémoire RAM</label>
+                    <select id="mc-ram">
+                        <option value="2">2 Go</option>
+                        <option value="4" selected>4 Go</option>
+                        <option value="6">6 Go</option>
+                        <option value="8">8 Go</option>
+                        <option value="12">12 Go</option>
+                        <option value="16">16 Go</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="mc-cpu">Processeur (vCPU)</label>
+                    <select id="mc-cpu">
+                        <option value="1">1 vCPU</option>
+                        <option value="2" selected>2 vCPU</option>
+                        <option value="3">3 vCPU</option>
+                        <option value="4">4 vCPU</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="mc-storage">Stockage NVMe</label>
+                    <select id="mc-storage">
+                        <option value="10">10 Go</option>
+                        <option value="20" selected>20 Go</option>
+                        <option value="40">40 Go</option>
+                        <option value="60">60 Go</option>
+                        <option value="100">100 Go</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <aside class="config-summary">
+                <h3>Ton serveur</h3>
+                <div class="summary-line"><span>RAM</span><strong id="summary-ram">4 Go</strong></div>
+                <div class="summary-line"><span>Processeur</span><strong id="summary-cpu">2 vCPU</strong></div>
+                <div class="summary-line"><span>Stockage</span><strong id="summary-storage">20 Go</strong></div>
+                <div class="summary-line"><span>Logiciel</span><strong id="summary-software">Paper</strong></div>
+                <div class="summary-price">
+                    <span>Prix estimatif</span>
+                    <strong id="mc-price">8,99 € <small>/ mois</small></strong>
+                </div>
+                <p class="config-disclaimer">Simulation tarifaire indicative. Offre non disponible à la commande pour le moment.</p>
+                <button type="button" class="config-button" disabled>Bientôt disponible</button>
+            </aside>
+        </div>
+    </section>
+
+    <!-- VPS HOSTING -->
+    <section class="shop-category" id="vps">
+        <h2>VPS Hosting</h2>
+        <p>Des machines virtuelles adaptées à vos besoins.</p>
+
+        <div class="shop-grid">
+
+            <article class="shop-card">
+                <h3>VPS Linux</h3>
+                <p>Ubuntu, Debian et autres distributions.</p>
+                <span>Configuration personnalisable</span>
+                <a href="#vps-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>VPS Windows</h3>
+                <p>Un environnement Windows à distance.</p>
+                <span>Configuration personnalisable</span>
+                <a href="#vps-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONFIGURATEUR VPS -->
+    <section class="vps-config" id="vps-config">
+        <div class="config-heading">
+            <span class="shop-label">CONFIGURATEUR VPS</span>
+            <h2>Configure ton <span>VPS</span></h2>
+            <p>Une machine virtuelle adaptée à tes besoins.</p>
+        </div>
+
+        <div class="config-layout">
+            <div class="config-options">
+
+                <div class="config-field">
+                    <label for="vps-os">Système d'exploitation</label>
+                    <select id="vps-os">
+                        <option value="Linux">Linux</option>
+                        <option value="Windows">Windows</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="vps-cpu">Processeur</label>
+                    <select id="vps-cpu">
+                        <option value="1">1 vCPU</option>
+                        <option value="2" selected>2 vCPU</option>
+                        <option value="4">4 vCPU</option>
+                        <option value="6">6 vCPU</option>
+                        <option value="8">8 vCPU</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="vps-ram">Mémoire RAM</label>
+                    <select id="vps-ram">
+                        <option value="2">2 Go</option>
+                        <option value="4" selected>4 Go</option>
+                        <option value="8">8 Go</option>
+                        <option value="16">16 Go</option>
+                        <option value="32">32 Go</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="vps-storage">Stockage NVMe</label>
+                    <select id="vps-storage">
+                        <option value="30">30 Go</option>
+                        <option value="50" selected>50 Go</option>
+                        <option value="100">100 Go</option>
+                        <option value="200">200 Go</option>
+                        <option value="500">500 Go</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="vps-backup">Sauvegardes automatiques</label>
+                    <select id="vps-backup">
+                        <option value="0">Sans sauvegarde</option>
+                        <option value="1">Avec sauvegardes</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <aside class="config-summary">
+                <h3>Ton VPS</h3>
+                <div class="summary-line"><span>Système</span><strong id="vps-summary-os">Linux</strong></div>
+                <div class="summary-line"><span>Processeur</span><strong id="vps-summary-cpu">2 vCPU</strong></div>
+                <div class="summary-line"><span>RAM</span><strong id="vps-summary-ram">4 Go</strong></div>
+                <div class="summary-line"><span>Stockage</span><strong id="vps-summary-storage">50 Go</strong></div>
+                <div class="summary-line"><span>Sauvegardes</span><strong id="vps-summary-backup">Non</strong></div>
+                <div class="summary-price">
+                    <span>Prix estimatif</span>
+                    <strong id="vps-price">À calculer</strong>
+                </div>
+                <p class="config-disclaimer">Simulation tarifaire indicative. Les ressources et disponibilités seront confirmées avant commercialisation.</p>
+                <button type="button" class="config-button" disabled>Bientôt disponible</button>
+            </aside>
+        </div>
+    </section>
+
+    <!-- WEB HOSTING -->
+    <section class="shop-category" id="web">
+        <h2>Web Hosting</h2>
+        <p>Hébergez vos sites et vos applications.</p>
+
+        <div class="shop-grid">
+
+            <article class="shop-card">
+                <h3>Web Starter</h3>
+                <p>Pour vos premiers sites web.</p>
+                <span>Bientôt disponible</span>
+                <a href="#web-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>Web Pro</h3>
+                <p>Pour vos projets plus avancés.</p>
+                <span>Bientôt disponible</span>
+                <a href="#web-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONFIGURATEUR WEB -->
+    <section class="web-config" id="web-config">
+        <div class="config-heading">
+            <span class="shop-label">CONFIGURATEUR WEB</span>
+            <h2>Configure ton <span>hébergement Web</span></h2>
+            <p>Un hébergement adapté à tes sites et applications.</p>
+        </div>
+
+        <div class="config-layout">
+            <div class="config-options">
+
+                <div class="config-field">
+                    <label for="web-storage">Stockage NVMe</label>
+                    <select id="web-storage">
+                        <option value="5">5 Go</option>
+                        <option value="10" selected>10 Go</option>
+                        <option value="25">25 Go</option>
+                        <option value="50">50 Go</option>
+                        <option value="100">100 Go</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="web-sites">Nombre de sites</label>
+                    <select id="web-sites">
+                        <option value="1">1 site</option>
+                        <option value="5" selected>5 sites</option>
+                        <option value="10">10 sites</option>
+                        <option value="25">25 sites</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="web-databases">Bases de données</label>
+                    <select id="web-databases">
+                        <option value="1">1 base</option>
+                        <option value="5" selected>5 bases</option>
+                        <option value="10">10 bases</option>
+                        <option value="25">25 bases</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="web-emails">Comptes e-mail</label>
+                    <select id="web-emails">
+                        <option value="0">Aucun</option>
+                        <option value="5" selected>5 comptes</option>
+                        <option value="10">10 comptes</option>
+                        <option value="25">25 comptes</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="web-backup">Sauvegardes automatiques</label>
+                    <select id="web-backup">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="web-ssl">Certificat SSL</label>
+                    <select id="web-ssl">
+                        <option value="1">Inclus</option>
+                        <option value="0">Non inclus</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <aside class="config-summary">
+                <h3>Ton hébergement Web</h3>
+                <div class="summary-line"><span>Stockage</span><strong id="web-summary-storage">10 Go</strong></div>
+                <div class="summary-line"><span>Sites</span><strong id="web-summary-sites">5</strong></div>
+                <div class="summary-line"><span>Bases de données</span><strong id="web-summary-databases">5</strong></div>
+                <div class="summary-line"><span>Comptes e-mail</span><strong id="web-summary-emails">5</strong></div>
+                <div class="summary-line"><span>Sauvegardes</span><strong id="web-summary-backup">Non</strong></div>
+                <div class="summary-line"><span>SSL</span><strong id="web-summary-ssl">Inclus</strong></div>
+                <div class="summary-price">
+                    <span>Prix estimatif</span>
+                    <strong id="web-price">À calculer</strong>
+                </div>
+                <p class="config-disclaimer">Simulation tarifaire indicative. Offre non disponible à la commande pour le moment.</p>
+                <button type="button" class="config-button" disabled>Bientôt disponible</button>
+            </aside>
+        </div>
+    </section>
+
+    <!-- CLOUD & STORAGE -->
+    <section class="shop-category" id="cloud">
+        <h2>Cloud & Storage</h2>
+        <p>Stockez, sauvegardez et gérez vos données.</p>
+
+        <div class="shop-grid">
+
+            <article class="shop-card">
+                <h3>Cloud Storage</h3>
+                <p>Un espace de stockage pour vos fichiers.</p>
+                <span>Bientôt disponible</span>
+                <a href="#cloud-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+            <article class="shop-card">
+                <h3>Backup</h3>
+                <p>Des sauvegardes pour vos projets.</p>
+                <span>Bientôt disponible</span>
+                <a href="#cloud-config" class="shop-card-button">Configurer →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONFIGURATEUR CLOUD -->
+    <section class="cloud-config" id="cloud-config">
+        <div class="config-heading">
+            <span class="shop-label">CONFIGURATEUR CLOUD</span>
+            <h2>Configure ton <span>Cloud Storage</span></h2>
+            <p>Un espace sécurisé pour stocker et sauvegarder tes données.</p>
+        </div>
+
+        <div class="config-layout">
+            <div class="config-options">
+
+                <div class="config-field">
+                    <label for="cloud-storage">Capacité de stockage</label>
+                    <select id="cloud-storage">
+                        <option value="100">100 Go</option>
+                        <option value="250" selected>250 Go</option>
+                        <option value="500">500 Go</option>
+                        <option value="1000">1 To</option>
+                        <option value="2000">2 To</option>
+                        <option value="5000">5 To</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="cloud-type">Type de stockage</label>
+                    <select id="cloud-type">
+                        <option value="standard">Standard</option>
+                        <option value="premium">Performance</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="cloud-backups">Sauvegardes automatiques</label>
+                    <select id="cloud-backups">
+                        <option value="0">Désactivées</option>
+                        <option value="1" selected>Activées</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="cloud-retention">Rétention des sauvegardes</label>
+                    <select id="cloud-retention">
+                        <option value="7">7 jours</option>
+                        <option value="14" selected>14 jours</option>
+                        <option value="30">30 jours</option>
+                        <option value="90">90 jours</option>
+                    </select>
+                </div>
+
+                <div class="config-field">
+                    <label for="cloud-users">Nombre d'utilisateurs</label>
+                    <select id="cloud-users">
+                        <option value="1">1 utilisateur</option>
+                        <option value="3" selected>3 utilisateurs</option>
+                        <option value="5">5 utilisateurs</option>
+                        <option value="10">10 utilisateurs</option>
+                        <option value="20">20 utilisateurs</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <aside class="config-summary">
+                <h3>Ton espace Cloud</h3>
+                <div class="summary-line"><span>Stockage</span><strong id="cloud-summary-storage">250 Go</strong></div>
+                <div class="summary-line"><span>Performance</span><strong id="cloud-summary-type">Standard</strong></div>
+                <div class="summary-line"><span>Sauvegardes</span><strong id="cloud-summary-backups">Activées</strong></div>
+                <div class="summary-line"><span>Rétention</span><strong id="cloud-summary-retention">14 jours</strong></div>
+                <div class="summary-line"><span>Utilisateurs</span><strong id="cloud-summary-users">3</strong></div>
+                <div class="summary-price">
+                    <span>Prix estimatif</span>
+                    <strong id="cloud-price">À calculer</strong>
+                </div>
+                <p class="config-disclaimer">Simulation tarifaire indicative. Les capacités et disponibilités seront confirmées avant commercialisation.</p>
+                <button type="button" class="config-button" disabled>Bientôt disponible</button>
+            </aside>
+        </div>
+    </section>
+
+    <div class="shop-notice">
+        Les offres présentées sont en préparation.
+        Les configurations et disponibilités seront confirmées
+        avant l'ouverture commerciale.
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 ItsLoni Labs — Tous droits réservés.</p>
+</footer>
+
+<script src="js/boutique.js"></script>
+</body>
+</html>

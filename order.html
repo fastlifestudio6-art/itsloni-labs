@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander Minecraft | ItsLoni Labs</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order.css">
+</head>
+
+<body class="order-page">
+
+<header class="order-header">
+    <a href="index.html" class="order-brand">
+        <span class="logo">IL</span>
+        <span>ItsLoni Labs</span>
+    </a>
+
+    <a href="dashboard.html" class="back-link">
+        Espace client →
+    </a>
+</header>
+
+<main class="order-container">
+
+    <div class="order-intro">
+        <span class="welcome-kicker">ITSLONI LABS / GAME HOSTING</span>
+        <h1>Commander Minecraft</h1>
+        <p>
+            Configurez votre serveur et sélectionnez votre forfait.
+        </p>
+    </div>
+
+    <!-- CONFIGURATION TRANSMISE DEPUIS LA BOUTIQUE -->
+    <section class="order-summary custom-config-summary"
+             id="customConfigSummary" hidden>
+
+        <span class="welcome-kicker">VOTRE CONFIGURATION</span>
+        <h2>Votre serveur personnalisé</h2>
+
+        <div class="custom-config-grid">
+            <div>
+                <span>RAM</span>
+                <strong id="configRam">—</strong>
+            </div>
+
+            <div>
+                <span>Processeur</span>
+                <strong id="configCpu">—</strong>
+            </div>
+
+            <div>
+                <span>Stockage</span>
+                <strong id="configStorage">—</strong>
+            </div>
+
+            <div>
+                <span>Logiciel</span>
+                <strong id="configSoftware">—</strong>
+            </div>
+
+            <div>
+                <span>Version</span>
+                <strong id="configVersion">—</strong>
+            </div>
+
+            <div>
+                <span>Prix indicatif affiché en boutique</span>
+                <strong id="configPrice">—</strong>
+            </div>
+        </div>
+
+        <p class="config-notice">
+            Cette configuration est indicative. Pour le paiement,
+            sélectionnez l'un des forfaits disponibles ci-dessous.
+        </p>
+    </section>
+
+    <!-- FORFAITS DISPONIBLES -->
+    <div class="minecraft-plans">
+
+        <article class="minecraft-plan">
+            <span class="plan-label">POUR COMMENCER</span>
+            <h2>Starter</h2>
+
+            <div class="plan-price">
+                4,99 € <small>/ mois</small>
+            </div>
+
+            <ul>
+                <li>4 Go RAM</li>
+                <li>2 vCPU</li>
+                <li>15 Go NVMe</li>
+                <li>Protection anti-DDoS</li>
+            </ul>
+
+            <button type="button" class="plan-button"
+                    data-plan="starter">
+                Choisir Starter
+            </button>
+        </article>
+
+        <article class="minecraft-plan popular">
+            <span class="popular-label">LE PLUS POPULAIRE</span>
+            <h2>Advanced</h2>
+
+            <div class="plan-price">
+                8,99 € <small>/ mois</small>
+            </div>
+
+            <ul>
+                <li>8 Go RAM</li>
+                <li>3 vCPU</li>
+                <li>30 Go NVMe</li>
+                <li>Protection anti-DDoS</li>
+            </ul>
+
+            <button type="button" class="plan-button"
+                    data-plan="advanced">
+                Choisir Advanced
+            </button>
+        </article>
+
+        <article class="minecraft-plan">
+            <span class="plan-label">PUISSANCE MAXIMALE</span>
+            <h2>Ultimate</h2>
+
+            <div class="plan-price">
+                14,99 € <small>/ mois</small>
+            </div>
+
+            <ul>
+                <li>12 Go RAM</li>
+                <li>4 vCPU</li>
+                <li>50 Go NVMe</li>
+                <li>Protection anti-DDoS</li>
+            </ul>
+
+            <button type="button" class="plan-button"
+                    data-plan="ultimate">
+                Choisir Ultimate
+            </button>
+        </article>
+
+    </div>
+
+    <!-- RÉCAPITULATIF ET COMMANDE -->
+    <section class="order-summary" id="orderSummary" hidden>
+        <span class="welcome-kicker">VOTRE SÉLECTION</span>
+        <h2>Récapitulatif de commande</h2>
+
+        <p id="selectedPlan"></p>
+        <strong id="selectedPrice"></strong>
+
+        <div class="order-config">
+            <label for="serverName">Nom de votre serveur</label>
+            <input id="serverName" type="text"
+                   maxlength="40"
+                   placeholder="Mon serveur Minecraft">
+
+            <label for="minecraftVersion">Version Minecraft</label>
+            <select id="minecraftVersion">
+                <option value="1.21.x">1.21.x</option>
+                <option value="1.20.1">1.20.1</option>
+                <option value="1.19.4">1.19.4</option>
+            </select>
+
+            <label for="serverSoftware">Type de serveur</label>
+            <select id="serverSoftware">
+                <option value="Paper">Paper</option>
+                <option value="Vanilla">Vanilla</option>
+                <option value="Spigot">Spigot</option>
+                <option value="Forge">Forge</option>
+                <option value="Fabric">Fabric</option>
+            </select>
+        </div>
+
+        <button type="button" id="continueOrder">
+            Continuer vers le paiement →
+        </button>
+
+        <p id="orderMessage" role="status"></p>
+    </section>
+
+</main>
+
+<script src="js/order.js" defer></script>
+
+</body>
+</html>

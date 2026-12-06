@@ -1,0 +1,343 @@
+
+.order-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(119, 62, 255, .18), transparent 55%),
+        #080812;
+    color: #fff;
+}
+
+.order-header {
+    height: 80px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    background: rgba(10,10,25,.75);
+}
+
+.order-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-weight: 800;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.order-brand .logo {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#873cff,#267cff);
+    box-shadow: 0 0 25px rgba(119,62,255,.4);
+}
+
+.back-link {
+    color: #bba8ff;
+    text-decoration: none;
+}
+
+.order-container {
+    width: min(1200px, 90%);
+    margin: 65px auto;
+}
+
+.order-intro {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.order-intro h1 {
+    font-size: clamp(32px,5vw,52px);
+    margin: 15px 0;
+    background: linear-gradient(90deg,#bd8cff,#55aaff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.order-intro p {
+    color: #a7a7bd;
+}
+
+.minecraft-plans {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.minecraft-plan {
+    position: relative;
+    padding: 32px 27px;
+    border: 1px solid rgba(151,115,255,.22);
+    border-radius: 20px;
+    background: linear-gradient(145deg,#17152b,#0d0d19);
+    transition: .3s ease;
+}
+
+.minecraft-plan:hover {
+    transform: translateY(-7px);
+    border-color: #9662ff;
+    box-shadow: 0 15px 45px rgba(104,55,255,.18);
+}
+
+.minecraft-plan.popular {
+    border-color: #8755ff;
+    box-shadow: 0 0 35px rgba(120,70,255,.15);
+}
+
+.plan-label,
+.popular-label {
+    color: #9c83ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.popular-label {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    padding: 7px 14px;
+    color: white;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#813cff,#287dff);
+}
+
+.minecraft-plan h2 {
+    margin: 20px 0;
+    font-size: 25px;
+}
+
+.plan-price {
+    font-size: 32px;
+    font-weight: 900;
+    color: white;
+}
+
+.plan-price small {
+    color: #9999b0;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.minecraft-plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 28px 0;
+}
+
+.minecraft-plan li {
+    padding: 12px 0;
+    color: #c3c3d5;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.minecraft-plan li::before {
+    content: "✓";
+    color: #8d65ff;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.plan-button,
+#continueOrder {
+    width: 100%;
+    padding: 14px;
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    background: linear-gradient(100deg,#853cff,#287cff);
+    transition: .2s ease;
+}
+
+.plan-button:hover,
+#continueOrder:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 25px rgba(112,75,255,.35);
+}
+
+.order-summary {
+    max-width: 650px;
+    margin: 55px auto;
+    padding: 35px;
+    border: 1px solid rgba(143,102,255,.35);
+    border-radius: 20px;
+    background: #121222;
+    box-shadow: 0 0 40px rgba(100,60,255,.12);
+}
+
+.order-summary h2 {
+    margin: 12px 0 25px;
+}
+
+#selectedPlan {
+    color: #c5b5ff;
+}
+
+#selectedPrice {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.order-config {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.order-config label {
+    margin-top: 10px;
+    color: #c9c9dc;
+    font-size: 14px;
+}
+
+.order-config input,
+.order-config select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid #34334d;
+    background: #0b0b17;
+    color: white;
+    outline: none;
+}
+
+.order-config input:focus,
+.order-config select:focus {
+    border-color: #8c62ff;
+}
+
+#orderMessage {
+    color: #aaa;
+    margin-top: 15px;
+}
+
+@media (max-width: 850px) {
+    .minecraft-plans {
+        grid-template-columns: 1fr;
+    }
+
+    .order-container {
+        margin: 40px auto;
+    }
+}
+
+@media (max-width: 500px) {
+    .order-header {
+        padding: 0 5%;
+    }
+
+    .order-summary {
+        padding: 23px;
+    }
+}
+
+.plan-button.selected {
+    background: linear-gradient(100deg, #b83cff, #267cff);
+    box-shadow: 0 0 25px rgba(145, 75, 255, .4);
+}
+
+.plan-button:disabled {
+    opacity: .7;
+    cursor: not-allowed;
+}
+
+
+/* =====================================
+   CONFIGURATION PERSONNALISÉE
+===================================== */
+
+.custom-config-summary {
+    max-width: 760px;
+    margin: 0 auto 45px;
+    padding: 32px;
+    background:
+        radial-gradient(circle at top right, rgba(137,60,255,.16), transparent 55%),
+        linear-gradient(145deg, #17152f, #101020);
+    border: 1px solid rgba(151,100,255,.45);
+    box-shadow: 0 0 45px rgba(104,55,255,.15);
+}
+
+.custom-config-summary h2 {
+    margin: 12px 0 25px;
+    font-size: 25px;
+}
+
+.custom-config-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.custom-config-grid > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 17px;
+    min-width: 0;
+    border-radius: 12px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(255,255,255,.07);
+}
+
+.custom-config-grid span {
+    color: #a9a0c9;
+    font-size: 12px;
+}
+
+.custom-config-grid strong {
+    color: #fff;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.custom-config-grid > div:last-child {
+    grid-column: 1 / -1;
+    background: linear-gradient(100deg, rgba(137,60,255,.16), rgba(40,125,255,.12));
+    border-color: rgba(151,100,255,.3);
+}
+
+.custom-config-grid > div:last-child strong {
+    font-size: 27px;
+    color: #bd8cff;
+}
+
+.config-notice {
+    margin-top: 20px;
+    color: #aaa9c1;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 550px) {
+    .custom-config-summary {
+        padding: 22px;
+    }
+
+    .custom-config-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .custom-config-grid > div:last-child {
+        grid-column: auto;
+    }
+}
+
+/* Masquer correctement les éléments désactivés */
+.minecraft-plans[hidden],
+.order-summary[hidden],
+.custom-config-summary[hidden] {
+    display: none !important;
+}

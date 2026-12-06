@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tableau de bord client ItsLoni Labs">
+    <title>Dashboard | ItsLoni Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard-page">
+<div class="dashboard-layout">
+    <aside class="dashboard-sidebar" id="sidebar">
+        <a href="index.html" class="dashboard-brand">
+            <span class="logo">IL</span>
+            <span>ItsLoni Labs<small>CLIENT PANEL</small></span>
+        </a>
+
+        <div class="sidebar-label">ESPACE CLIENT</div>
+        <nav class="dashboard-nav">
+            <a href="#" class="dashboard-link active" data-page="overview"><span>▦</span> Tableau de bord</a>
+            <a href="#" class="dashboard-link" data-page="services"><span>▣</span> Mes services</a>
+            <a href="#" class="dashboard-link" data-page="orders"><span>🛒</span> Mes commandes</a>
+            <a href="#" class="dashboard-link" data-page="billing"><span>▤</span> Facturation</a>
+            <a href="#" class="dashboard-link" data-page="support"><span>◈</span> Support</a>
+        </nav>
+
+        <div class="sidebar-label">MON COMPTE</div>
+        <nav class="dashboard-nav">
+            <a href="#" class="dashboard-link" data-page="profile"><span>◉</span> Mon profil</a>
+            <a href="client.html" class="dashboard-link logout-link"><span>↪</span> Déconnexion</a>
+        </nav>
+
+        <div class="sidebar-bottom"><span class="sidebar-status"></span>Interface de démonstration</div>
+    </aside>
+
+    <main class="dashboard-content">
+        <header class="dashboard-topbar">
+            <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+            <div class="topbar-heading">
+                <span class="topbar-label">ITSLONI LABS / CLIENT AREA</span>
+                <h2>Tableau de bord</h2>
+            </div>
+            <div class="dashboard-user">
+                <div class="user-avatar" id="userAvatar">IL</div>
+                <div class="user-details">
+                    <strong id="userName">Chargement...</strong>
+                    <small id="userEmail">Chargement...</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- ACCUEIL -->
+        <section class="dashboard-welcome overview-section">
+            <div>
+                <span class="welcome-kicker">VOTRE ESPACE PERSONNEL</span>
+                <h1>Bonjour, <span id="welcomeName">Client</span> 👋</h1>
+                <p>Retrouvez ici tous vos services et vos informations.</p>
+            </div>
+            <div class="welcome-decoration">IL</div>
+        </section>
+
+        <section class="dashboard-stats overview-section">
+            <article class="stat-card">
+                <div class="stat-icon purple">▣</div><span>Serveurs actifs</span>
+                <strong id="overviewServers">0</strong><small>Vos hébergements</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-icon blue">🛒</div><span>Commandes</span>
+                <strong id="overviewOrders">0</strong><small>Commandes enregistrées</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-icon purple">▤</div><span>Abonnements</span>
+                <strong id="overviewSubscriptions">0</strong><small>Abonnements suivis</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-icon blue">◈</div><span>Tickets ouverts</span>
+                <strong>0</strong><small>Support prochainement</small>
+            </article>
+        </section>
+
+        <section class="dashboard-section overview-section">
+            <div class="section-title">
+                <div><span class="welcome-kicker">VOS HÉBERGEMENTS</span><h2>Mes services</h2></div>
+                <a href="boutique.html" class="dashboard-action">Découvrir les offres →</a>
+            </div>
+            <div class="dashboard-empty">
+                <div class="empty-icon">▣</div>
+                <h3>Consultez vos serveurs</h3>
+                <p>Vos serveurs et leurs ressources sont disponibles dans la rubrique Mes services.</p>
+                <button type="button" class="dashboard-button" data-open-page="services">Voir mes services</button>
+            </div>
+        </section>
+
+        <section class="dashboard-bottom-grid overview-section">
+            <article class="dashboard-panel">
+                <div class="panel-heading"><h3>Dernières commandes</h3><span>Historique</span></div>
+                <div id="recentOrders" class="recent-orders-list"><div class="panel-empty">Chargement...</div></div>
+            </article>
+            <article class="dashboard-panel">
+                <div class="panel-heading"><h3>Assistance</h3><span>Support client</span></div>
+                <div class="support-content">
+                    <div class="support-icon">◈</div>
+                    <strong>Besoin d'aide ?</strong>
+                    <p>Notre espace support sera disponible prochainement.</p>
+                    <a href="index.html#contact">Nous contacter →</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- MES SERVICES -->
+        <section class="dashboard-view" id="page-services" hidden>
+            <div class="section-title">
+                <div>
+                    <span class="welcome-kicker">ITSLONI LABS / HOSTING</span>
+                    <h2>Mes serveurs</h2>
+                    <p class="server-subtitle">Gérez et consultez vos services d'hébergement.</p>
+                </div>
+                <a href="boutique.html#gaming" class="dashboard-button">+ Commander un serveur</a>
+            </div>
+
+            <div class="dashboard-stats server-stats">
+                <article class="stat-card"><div class="stat-icon purple">▣</div><span>Total des serveurs</span><strong id="serversTotal">0</strong><small>Serveurs associés à votre compte</small></article>
+                <article class="stat-card"><div class="stat-icon blue">●</div><span>Serveurs en ligne</span><strong id="serversOnline">0</strong><small>En cours d'exécution</small></article>
+                <article class="stat-card"><div class="stat-icon purple">▤</div><span>RAM configurée</span><strong id="serversRam">0 Go</strong><small>Ressources attribuées</small></article>
+                <article class="stat-card"><div class="stat-icon blue">◈</div><span>Stockage configuré</span><strong id="serversStorage">0 Go</strong><small>Espace attribué</small></article>
+            </div>
+
+            <div class="server-toolbar">
+                <div><h3>Vos hébergements</h3><span id="serversCount">Chargement des services...</span></div>
+                <select id="serverFilter" class="server-filter" aria-label="Filtrer les serveurs">
+                    <option value="all">Tous les jeux</option>
+                    <option value="minecraft">Minecraft</option>
+                    <option value="fivem">FiveM</option>
+                    <option value="rust">Rust</option>
+                    <option value="ark">ARK</option>
+                    <option value="palworld">Palworld</option>
+                    <option value="valheim">Valheim</option>
+                </select>
+            </div>
+
+            <div class="server-list" id="serversList">
+                <div class="panel-empty">Chargement de vos serveurs...</div>
+            </div>
+            <p class="server-disclaimer">Les commandes de démarrage et d'arrêt utilisent actuellement le fournisseur de simulation locale. Aucun serveur de jeu réel n'est encore provisionné.</p>
+            <p id="serversMessage" class="inline-message" role="status"></p>
+        </section>
+
+        <!-- COMMANDES -->
+        <section class="dashboard-view" id="page-orders" hidden>
+            <div class="section-title">
+                <div><span class="welcome-kicker">HISTORIQUE</span><h2>Mes commandes</h2><p class="server-subtitle">Retrouvez toutes vos commandes ItsLoni Labs.</p></div>
+            </div>
+            <div class="dashboard-panel orders-panel">
+                <div class="panel-heading"><h3>Historique des commandes</h3><span id="ordersCount">0 commande</span></div>
+                <div id="ordersList" class="orders-list"><div class="panel-empty">Chargement des commandes...</div></div>
+            </div>
+        </section>
+
+        <!-- FACTURATION -->
+        <section class="dashboard-view" id="page-billing" hidden>
+            <div class="section-title">
+                <div><span class="welcome-kicker">PAIEMENTS</span><h2>Facturation et abonnements</h2><p class="server-subtitle">Consultez vos abonnements et gérez vos paiements via Stripe.</p></div>
+            </div>
+            <div class="dashboard-stats billing-stats">
+                <article class="stat-card"><div class="stat-icon purple">▤</div><span>Total des factures</span><strong id="invoiceTotal">0</strong><small>Factures enregistrées dans Stripe</small></article>
+                <article class="stat-card"><div class="stat-icon blue">€</div><span>Factures impayées</span><strong id="unpaidCount">0</strong><small id="unpaidAmount">0,00 € à régler</small></article>
+            </div>
+            <div class="dashboard-panel subscriptions-panel">
+                <div class="panel-heading"><h3>Mes abonnements</h3><span id="subscriptionsCount">0 abonnement</span></div>
+                <p class="billing-intro">Gérez vos abonnements et vos moyens de paiement depuis le portail sécurisé Stripe.</p>
+                <div id="subscriptionsList" class="subscriptions-list"><div class="panel-empty">Chargement des abonnements...</div></div>
+                <p id="billingMessage" class="inline-message" role="status"></p>
+            </div>
+        </section>
+
+        <!-- SUPPORT -->
+        <section class="dashboard-view" id="page-support" hidden>
+            <div class="section-title"><div><span class="welcome-kicker">ASSISTANCE</span><h2>Support technique</h2></div></div>
+            <div class="dashboard-empty">
+                <div class="empty-icon">◈</div><h3>Centre d'assistance</h3>
+                <p>Le système de tickets sera disponible prochainement.</p>
+                <a href="index.html#contact" class="dashboard-button">Nous contacter</a>
+            </div>
+        </section>
+
+        <!-- PROFIL -->
+        <section class="dashboard-view" id="page-profile" hidden>
+            <div class="section-title"><div><span class="welcome-kicker">ITSLONI LABS / ACCOUNT</span><h2>Mon profil</h2><p class="server-subtitle">Gérez vos informations personnelles et la sécurité de votre compte.</p></div></div>
+
+            <div class="dashboard-panel profile-panel">
+                <div class="profile-header">
+                    <div class="user-avatar" id="profileAvatar">IL</div>
+                    <div><h3 id="profileName">Chargement...</h3><p id="profileEmail">Chargement...</p><span class="profile-status">● Compte actif</span></div>
+                </div>
+                <div class="profile-information">
+                    <div><span>Identifiant client</span><strong id="profileId">Chargement...</strong></div>
+                    <div><span>Date d'inscription</span><strong id="profileCreated">Chargement...</strong></div>
+                </div>
+            </div>
+
+            <div class="dashboard-panel profile-edit-panel">
+                <div class="panel-heading"><h3>Informations personnelles</h3><span>Mon compte</span></div>
+                <form id="profileForm" class="profile-form">
+                    <label for="editName">Nom complet</label>
+                    <input type="text" id="editName" minlength="2" maxlength="80" required>
+                    <label for="editEmail">Adresse e-mail</label>
+                    <input type="email" id="editEmail" maxlength="254" required>
+                    <label for="profileCurrentPassword">Mot de passe actuel</label>
+                    <input type="password" id="profileCurrentPassword" autocomplete="current-password" required>
+                    <button type="submit" class="dashboard-button">Enregistrer les modifications →</button>
+                    <p id="profileMessage" class="profile-message" role="status"></p>
+                </form>
+            </div>
+
+            <div class="dashboard-panel profile-edit-panel">
+                <div class="panel-heading"><h3>Sécurité du compte</h3><span>Mot de passe</span></div>
+                <form id="passwordForm" class="profile-form">
+                    <label for="currentPassword">Mot de passe actuel</label>
+                    <input type="password" id="currentPassword" autocomplete="current-password" required>
+                    <label for="newPassword">Nouveau mot de passe</label>
+                    <input type="password" id="newPassword" minlength="10" maxlength="72" autocomplete="new-password" required>
+                    <label for="confirmNewPassword">Confirmer le nouveau mot de passe</label>
+                    <input type="password" id="confirmNewPassword" minlength="10" maxlength="72" autocomplete="new-password" required>
+                    <button type="submit" class="dashboard-button">Modifier mon mot de passe →</button>
+                    <p id="passwordMessage" class="profile-message" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            <span>© <span id="dashboardYear"></span> ItsLoni Labs. Tous droits réservés.</span>
+            <span>Infrastructure · Hébergement · Innovation</span>
+        </footer>
+    </main>
+</div>
+<script src="js/dashboard.js" defer></script>
+</body>
+</html>

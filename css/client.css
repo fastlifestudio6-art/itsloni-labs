@@ -1,0 +1,341 @@
+
+/* ITSLONI LABS - ESPACE CLIENT */
+
+.client-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 35%, rgba(105, 43, 180, 0.18), transparent 55%),
+        #090817;
+}
+
+.client-header {
+    position: relative;
+    z-index: 5;
+    width: min(1150px, 92%);
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.client-header .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.client-header .brand small {
+    display: block;
+    color: #a855ff;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+.client-back {
+    color: #c5b8df;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .25s ease;
+}
+
+.client-back:hover {
+    color: #a855ff;
+}
+
+.client-main {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 18px 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.client-glow {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: #792dff;
+    filter: blur(160px);
+    opacity: .16;
+    pointer-events: none;
+}
+
+.client-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    padding: 38px;
+    border: 1px solid rgba(168, 85, 255, .28);
+    border-radius: 20px;
+    background: rgba(15, 12, 32, .94);
+    box-shadow:
+        0 0 35px rgba(111, 45, 220, .12),
+        inset 0 0 25px rgba(168, 85, 255, .025);
+    backdrop-filter: blur(15px);
+}
+
+.client-logo {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #a855ff, #167dff);
+    color: white;
+    font-size: 21px;
+    font-weight: 900;
+    box-shadow: 0 0 25px rgba(168, 85, 255, .35);
+}
+
+.client-heading {
+    text-align: center;
+}
+
+.client-kicker {
+    color: #a855ff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.client-heading h1 {
+    color: white;
+    font-size: 27px;
+    margin: 13px 0 9px;
+}
+
+.client-heading p {
+    color: #a6a2ba;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.client-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 28px 0;
+    padding: 5px;
+    border-radius: 10px;
+    background: #100d20;
+}
+
+.client-tab {
+    border: 0;
+    border-radius: 8px;
+    padding: 12px;
+    color: #a6a2ba;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 700;
+    transition: .25s ease;
+}
+
+.client-tab.active {
+    color: white;
+    background: linear-gradient(110deg, #7936c7, #354fba);
+    box-shadow: 0 0 15px rgba(168, 85, 255, .2);
+}
+
+.client-form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.client-form[hidden] {
+    display: none;
+}
+
+.client-form > label {
+    color: #ded9ed;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.client-form input:not([type="checkbox"]) {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgba(168, 85, 255, .2);
+    border-radius: 9px;
+    background: #0c0a19;
+    color: white;
+    padding: 14px;
+    outline: none;
+    font-size: 13px;
+    transition: .25s ease;
+}
+
+.client-form input:focus {
+    border-color: #a855ff;
+    box-shadow: 0 0 12px rgba(168, 85, 255, .17);
+}
+
+.client-form input::placeholder {
+    color: #77738d;
+}
+
+.client-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 8px 0 12px;
+    font-size: 11px;
+}
+
+.remember-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #aaa6bd;
+}
+
+.forgot-password {
+    color: #b985ff;
+    cursor: default;
+}
+
+.client-submit {
+    border: 0;
+    border-radius: 9px;
+    padding: 15px;
+    color: white;
+    background: linear-gradient(110deg, #873bd5, #2869df);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s ease;
+    box-shadow: 0 0 18px rgba(124, 68, 220, .2);
+}
+
+.client-submit span {
+    margin-left: 8px;
+}
+
+.client-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(124, 68, 220, .45);
+}
+
+.client-message {
+    display: none;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    color: #d7c6ff;
+    background: rgba(168, 85, 255, .1);
+    border: 1px solid rgba(168, 85, 255, .2);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.client-message.show {
+    display: block;
+}
+
+.client-separator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    color: #77718d;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.client-separator::before,
+.client-separator::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: rgba(168, 85, 255, .18);
+}
+
+.client-footer {
+    color: #77718d;
+    text-align: center;
+    font-size: 10px;
+    margin: 15px 0 0;
+}
+
+.client-bottom {
+    position: relative;
+    z-index: 1;
+    color: #77718d;
+    font-size: 10px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+@media (max-width: 520px) {
+    .client-header {
+        padding: 18px 0;
+    }
+
+    .client-card {
+        padding: 27px 20px;
+    }
+
+    .client-heading h1 {
+        font-size: 23px;
+    }
+
+    .client-back {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .client-page *,
+    .client-page *::before,
+    .client-page *::after {
+        transition: none !important;
+    }
+}
+
+/* MESSAGES DE CONNEXION */
+
+.client-message {
+    min-height: 20px;
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.client-message:empty {
+    display: none;
+}
+
+.client-message.error {
+    color: #ff7189;
+}
+
+.client-message.success {
+    color: #60dda2;
+}
+
+.client-message.info {
+    color: #b985ff;
+}
+
+.client-submit:disabled {
+    opacity: .65;
+    cursor: wait;
+}
+
+.forgot-password {
+    cursor: pointer;
+}

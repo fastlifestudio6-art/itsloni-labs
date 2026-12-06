@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gestion de serveur Minecraft - ItsLoni Labs">
+    <title>Gestion du serveur | ItsLoni Labs</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/server.css">
+</head>
+
+<body class="server-page">
+
+<div class="server-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="server-sidebar">
+
+        <a href="dashboard.html" class="server-brand">
+            <span class="logo">IL</span>
+            <span>
+                ItsLoni Labs
+                <small>SERVER PANEL</small>
+            </span>
+        </a>
+
+        <div class="server-sidebar-label">GESTION DU SERVEUR</div>
+
+        <a href="#console" class="server-nav active">⌘ Console</a>
+        <a href="#resources" class="server-nav">▤ Ressources</a>
+        <a href="#settings" class="server-nav">⚙ Paramètres</a>
+
+        <div class="server-sidebar-label">ESPACE CLIENT</div>
+
+        <a href="dashboard.html" class="server-nav">← Retour au panel</a>
+
+        <div class="server-sidebar-bottom">
+            <span class="server-status-dot"></span>
+            Environnement de démonstration
+        </div>
+
+    </aside>
+
+    <!-- CONTENU -->
+
+    <main class="server-content">
+
+        <header class="server-topbar">
+            <div>
+                <span class="server-kicker">ITSLONI LABS / GAME HOSTING</span>
+                <h1>Gestion du serveur</h1>
+            </div>
+
+            <a href="dashboard.html" class="server-back">
+                ← Espace client
+            </a>
+        </header>
+
+        <!-- INFORMATIONS SERVEUR -->
+
+        <section class="server-heading-card">
+
+            <div class="server-game-icon">⛏</div>
+
+            <div class="server-heading-info">
+                <span class="server-kicker">MINECRAFT SERVER</span>
+                <h2>Survival – ItsLoni</h2>
+                <p>Paper · Version 1.21.x</p>
+
+                <div class="server-address">
+                    <span>Adresse du serveur</span>
+                    <strong id="serverAddress">play.itslonilabs.fr:25565</strong>
+                    <button id="copyAddress" type="button">Copier</button>
+                </div>
+            </div>
+
+            <div class="server-current-status" id="serverStatus">
+                <span class="server-status-dot"></span>
+                <span id="serverStatusText">Hors ligne (démo)</span>
+            </div>
+
+        </section>
+
+        <!-- COMMANDES -->
+
+        <section class="server-control-panel">
+
+            <div>
+                <span class="server-kicker">CONTRÔLE</span>
+                <h2>Gestion du serveur</h2>
+                <p>Démarrez ou arrêtez votre environnement.</p>
+            </div>
+
+            <div class="server-control-buttons">
+                <button class="server-control start" id="startServer">
+                    ▶ Démarrer
+                </button>
+
+                <button class="server-control restart" id="restartServer">
+                    ↻ Redémarrer
+                </button>
+
+                <button class="server-control stop" id="stopServer">
+                    ■ Arrêter
+                </button>
+            </div>
+
+        </section>
+
+        <!-- RESSOURCES -->
+
+        <section class="server-section" id="resources">
+
+            <div class="server-section-heading">
+                <div>
+                    <span class="server-kicker">PERFORMANCES</span>
+                    <h2>Ressources du serveur</h2>
+                </div>
+
+                <span class="demo-label">VALEURS FICTIVES</span>
+            </div>
+
+            <div class="server-resource-grid">
+
+                <article class="server-resource-card">
+                    <div class="resource-title">
+                        <span>CPU</span>
+                        <span class="resource-icon">⌘</span>
+                    </div>
+                    <strong id="cpuValue">0 %</strong>
+                    <div class="resource-track">
+                        <div class="resource-fill cpu-fill" id="cpuBar"></div>
+                    </div>
+                    <small>Utilisation processeur</small>
+                </article>
+
+                <article class="server-resource-card">
+                    <div class="resource-title">
+                        <span>MÉMOIRE RAM</span>
+                        <span class="resource-icon">▤</span>
+                    </div>
+                    <strong id="ramValue">0 / 8 Go</strong>
+                    <div class="resource-track">
+                        <div class="resource-fill ram-fill" id="ramBar"></div>
+                    </div>
+                    <small>Limite : 8 Go</small>
+                </article>
+
+                <article class="server-resource-card">
+                    <div class="resource-title">
+                        <span>STOCKAGE</span>
+                        <span class="resource-icon">▣</span>
+                    </div>
+                    <strong id="storageValue">12 / 50 Go</strong>
+                    <div class="resource-track">
+                        <div class="resource-fill storage-fill" id="storageBar"></div>
+                    </div>
+                    <small>Espace disque utilisé</small>
+                </article>
+
+                <article class="server-resource-card">
+                    <div class="resource-title">
+                        <span>JOUEURS</span>
+                        <span class="resource-icon">♙</span>
+                    </div>
+                    <strong id="playersValue">0 / 100</strong>
+                    <div class="resource-track">
+                        <div class="resource-fill players-fill" id="playersBar"></div>
+                    </div>
+                    <small>Joueurs connectés</small>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONSOLE -->
+
+        <section class="server-section" id="console">
+
+            <div class="server-section-heading">
+                <div>
+                    <span class="server-kicker">LIVE TERMINAL</span>
+                    <h2>Console du serveur</h2>
+                </div>
+
+                <span class="console-indicator">
+                    <span></span> CONSOLE DÉMO
+                </span>
+            </div>
+
+            <div class="server-console">
+
+                <div class="console-header">
+                    <div class="console-lights">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <span>ItsLoni Labs / Minecraft Console</span>
+
+                    <button id="clearConsole" type="button">
+                        Effacer
+                    </button>
+                </div>
+
+                <div class="console-output" id="consoleOutput" aria-live="polite">
+                    <p class="console-system">ItsLoni Labs - Console de démonstration</p>
+                    <p class="console-muted">Aucune connexion à un serveur réel.</p>
+                    <p class="console-muted">En attente d'une action...</p>
+                </div>
+
+                <form class="console-input-area" id="consoleForm">
+                    <span>root@itsloni:~#</span>
+
+                    <input
+                        type="text"
+                        id="consoleCommand"
+                        placeholder="Entrez une commande..."
+                        autocomplete="off"
+                        aria-label="Commande de démonstration"
+                    >
+
+                    <button type="submit">Envoyer</button>
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- PARAMÈTRES -->
+
+        <section class="server-section" id="settings">
+
+            <div class="server-section-heading">
+                <div>
+                    <span class="server-kicker">CONFIGURATION</span>
+                    <h2>Informations du serveur</h2>
+                </div>
+            </div>
+
+            <div class="server-info-grid">
+
+                <div>
+                    <span>Jeu</span>
+                    <strong>Minecraft Java Edition</strong>
+                </div>
+
+                <div>
+                    <span>Logiciel</span>
+                    <strong>Paper</strong>
+                </div>
+
+                <div>
+                    <span>Version</span>
+                    <strong>1.21.x</strong>
+                </div>
+
+                <div>
+                    <span>Port</span>
+                    <strong>25565</strong>
+                </div>
+
+                <div>
+                    <span>Mémoire allouée</span>
+                    <strong>8 Go</strong>
+                </div>
+
+                <div>
+                    <span>Identifiant</span>
+                    <strong>DEMO-MC-001</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="server-footer">
+            © <span id="serverYear"></span> ItsLoni Labs.
+            Tous droits réservés.
+            <span>Infrastructure · Hébergement · Innovation</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/server.js" defer></script>
+
+</body>
+</html>

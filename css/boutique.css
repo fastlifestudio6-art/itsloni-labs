@@ -1,0 +1,424 @@
+
+/* =====================================
+   ITSLONI LABS - BOUTIQUE
+===================================== */
+
+.shop-container {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+.shop-hero {
+    position: relative;
+    text-align: center;
+    padding: 90px 20px;
+    margin-bottom: 65px;
+    border: 1px solid rgba(168, 85, 255, 0.25);
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(126, 48, 210, 0.22), transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(0, 170, 255, 0.16), transparent 40%),
+        #10101b;
+    box-shadow: 0 0 45px rgba(116, 52, 200, 0.12);
+}
+
+.shop-label {
+    color: #00c8ff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.shop-hero h1 {
+    margin: 22px 0;
+    color: white;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.12;
+}
+
+.shop-hero h1 span {
+    background: linear-gradient(90deg, #a855ff, #00c8ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.shop-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #aaaabd;
+    line-height: 1.8;
+}
+
+.shop-category {
+    margin: 65px 0;
+    scroll-margin-top: 40px;
+}
+
+.shop-category h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.shop-category > p {
+    color: #9999ae;
+    margin-bottom: 28px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.shop-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 175px;
+    padding: 28px;
+    border: 1px solid rgba(168, 85, 255, 0.2);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #171725, #10101a);
+    transition: 0.3s ease;
+}
+
+.shop-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #a855ff, #00c8ff);
+    opacity: 0.7;
+}
+
+.shop-card:hover {
+    transform: translateY(-6px);
+    border-color: #a855ff;
+    box-shadow: 0 12px 35px rgba(126, 48, 210, 0.17);
+}
+
+.shop-card h3 {
+    color: white;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.shop-card p {
+    color: #aaaabd;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.shop-card span {
+    display: inline-block;
+    color: #00c8ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.shop-notice {
+    margin-top: 75px;
+    padding: 22px;
+    text-align: center;
+    color: #c4b5fd;
+    background: rgba(168, 85, 255, 0.08);
+    border: 1px solid rgba(168, 85, 255, 0.25);
+    border-radius: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+    .shop-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .shop-container {
+        padding: 35px 0;
+    }
+
+    .shop-hero {
+        padding: 60px 18px;
+    }
+
+    .shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-category h2 {
+        font-size: 25px;
+    }
+}
+
+/* HEADER BOUTIQUE */
+
+.header {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: relative;
+    z-index: 10;
+}
+
+.header .logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.header .logo span {
+    color: #a855ff;
+}
+
+.header .links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+}
+
+.header .links a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.header .links a:hover {
+    color: #00c8ff;
+}
+
+@media (max-width: 760px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header .links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* =====================================
+   CONFIGURATEUR MINECRAFT
+===================================== */
+
+.minecraft-config {
+    margin: 80px 0;
+    padding: 35px;
+    border: 1px solid rgba(168, 85, 255, 0.3);
+    border-radius: 22px;
+    background: linear-gradient(145deg, #151326, #10101b);
+    box-shadow: 0 0 35px rgba(126, 48, 210, 0.10);
+    scroll-margin-top: 40px;
+}
+
+.config-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.config-heading h2 {
+    color: white;
+    font-size: clamp(25px, 4vw, 36px);
+    margin: 15px 0;
+}
+
+.config-heading h2 span {
+    background: linear-gradient(90deg, #a855ff, #00c8ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.config-heading p {
+    color: #aaaabd;
+}
+
+.config-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.config-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.config-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.config-field label {
+    color: #ddd6fe;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.config-field input,
+.config-field select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    color: white;
+    background: #0c0b19;
+    border: 1px solid rgba(168, 85, 255, 0.35);
+    border-radius: 10px;
+    outline: none;
+    font: inherit;
+}
+
+.config-field select option {
+    color: white;
+    background: #171525;
+}
+
+.config-field input:focus,
+.config-field select:focus {
+    border-color: #00c8ff;
+    box-shadow: 0 0 12px rgba(0, 200, 255, 0.15);
+}
+
+.config-summary {
+    padding: 25px;
+    border: 1px solid rgba(0, 200, 255, 0.3);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #1b1930, #10101b);
+}
+
+.config-summary h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: #aaaabd;
+    font-size: 14px;
+}
+
+.summary-line strong {
+    color: white;
+    text-align: right;
+}
+
+.summary-price {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+    color: #aaaabd;
+}
+
+.summary-price strong {
+    color: #00c8ff;
+    font-size: 32px;
+}
+
+.summary-price small {
+    color: #aaaabd;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.config-disclaimer {
+    color: #aaaabd;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+.config-button {
+    width: 100%;
+    padding: 14px;
+    color: white;
+    background: linear-gradient(100deg, #873bd5, #168bff);
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 800;
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+@media (max-width: 800px) {
+    .config-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .minecraft-config {
+        padding: 20px;
+    }
+
+    .config-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   BOUTONS DES CARTES BOUTIQUE
+===================================== */
+
+.shop-card-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 11px 20px;
+    border-radius: 9px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    background: linear-gradient(110deg, #873bd5, #168bff);
+    border: 1px solid rgba(168, 85, 255, 0.6);
+    box-shadow: 0 0 15px rgba(168, 85, 255, 0.15);
+    transition: 0.25s ease;
+}
+
+.shop-card-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 22px rgba(0, 200, 255, 0.3);
+    background: linear-gradient(110deg, #a855ff, #00c8ff);
+}
+
+.shop-card-button span {
+    color: white;
+    font-size: 17px;
+}
+
+.shop-card-button.disabled {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #888899;
+    box-shadow: none;
+    cursor: not-allowed;
+    pointer-events: none;
+}
